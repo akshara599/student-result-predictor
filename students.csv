@@ -1,0 +1,16 @@
+hours_studied,attendance,assignments_completed,internet_access,result
+2,60,3,No,Fail
+5,75,6,Yes,Pass
+1,50,2,No,Fail
+6,85,8,Yes,Pass
+3,65,4,No,Fail
+7,90,9,Yes,Pass
+4,70,5,Yes,Pass
+2,55,3,No,Fail
+8,95,10,Yes,Pass
+5,80,7,Yes,Pass
+3,60,4,No,Fail
+6,88,8,Yes,Pass
+1,45,1,No,Fail
+7,92,9,Yes,Pass
+4,72,5,Yes,Pass
