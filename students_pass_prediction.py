@@ -50,7 +50,17 @@ accuracy = accuracy_score(y_test, y_pred)
 print("Accuracy:", accuracy)
 
 # Custom prediction
-new_student = [[5, 80, 7, 1]]
+# new_student = [[10, 10, 2, 1]]
+hours_studied=int(input("Enter the number of studied hours"))
+attendance=int(input("Enter the attendance of student"))
+assignments_completed=int(input("Enter the number of assignment completed by student"))
+internet_access=int(input("Enter the student has internet access or not ?"))
+new_student = [[
+    hours_studied,
+    attendance,
+    assignments_completed,
+    internet_access
+]]
 
 prediction = model.predict(new_student)
 
